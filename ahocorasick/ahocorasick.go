@@ -1,3 +1,4 @@
+// Package ahocorasick provides aho-corasick algorithm.
 package ahocorasick
 
 import (

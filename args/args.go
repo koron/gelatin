@@ -1,3 +1,4 @@
+// Package args provides experimental arguments parser.
 package args
 
 import (

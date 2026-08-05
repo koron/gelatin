@@ -1,3 +1,4 @@
+// Package omap provoides ordered map, not efficient, experimental.
 package omap
 
 import (
@@ -12,7 +13,7 @@ type OMap struct {
 
 // Entry provides an entry in OMap.  Returned by Entries().
 type Entry struct {
-	Key string
+	Key   string
 	Value interface{}
 }
 

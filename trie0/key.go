@@ -1,4 +1,4 @@
-package trie
+package trie0
 
 // Order represents result of key elements (Key) comparation.
 type Order int
