@@ -1,4 +1,4 @@
-package trie
+package trie0
 
 // TernaryTrie implements ternary trie.
 type TernaryTrie struct {

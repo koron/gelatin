@@ -1,5 +1,5 @@
-// Package trie provides retrieval trie tree, experimental, generic.
-package trie
+// Package trie0 provides retrieval trie tree, experimental, generic.
+package trie0
 
 import (
 	"container/list"
