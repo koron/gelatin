@@ -1,3 +1,4 @@
+// Package trie provides retrieval tree.
 package trie
 
 import (

@@ -25,13 +25,13 @@ func TestOMapKey(t *testing.T) {
 	m.Add("foo", 10)
 	m.Add("bar", 20)
 	m.Add("abc", 30)
-	if k := m.Key(0) ; k != "foo" {
+	if k := m.Key(0); k != "foo" {
 		t.Errorf("Key(0) must foo: %s", k)
 	}
-	if k := m.Key(1) ; k != "bar" {
+	if k := m.Key(1); k != "bar" {
 		t.Errorf("Key(1) must bar: %s", k)
 	}
-	if k := m.Key(2) ; k != "abc" {
+	if k := m.Key(2); k != "abc" {
 		t.Errorf("Key(2) must abc: %s", k)
 	}
 }
@@ -41,7 +41,7 @@ func TestOMapKeys(t *testing.T) {
 	m.Add("foo", 10)
 	m.Add("bar", 20)
 	m.Add("abc", 30)
-	keys := m.Keys();
+	keys := m.Keys()
 	if len(keys) != 3 {
 		t.Errorf("Keys() returns not 3: %d", len(keys))
 	}
@@ -61,16 +61,16 @@ func TestOMapGet(t *testing.T) {
 	m.Add("foo", 10)
 	m.Add("bar", 20)
 	m.Add("abc", 30)
-	if v := m.Get("foo").(int) ; v != 10 {
+	if v := m.Get("foo").(int); v != 10 {
 		t.Errorf("Get(foo) not 10: %d", v)
 	}
-	if v := m.Get("bar").(int) ; v != 20 {
+	if v := m.Get("bar").(int); v != 20 {
 		t.Errorf("Get(bar) not 20: %d", v)
 	}
-	if v := m.Get("abc").(int) ; v != 30 {
+	if v := m.Get("abc").(int); v != 30 {
 		t.Errorf("Get(abc) not 30: %d", v)
 	}
-	if v := m.Get("xxx") ; v != nil {
+	if v := m.Get("xxx"); v != nil {
 		t.Errorf("Get(xxx) not nil: %v", nil)
 	}
 }
